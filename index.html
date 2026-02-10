@@ -7,7 +7,14 @@
   </head>
   <body>
     <h1>Gestor Interactivo de Lista de Tareas</h1>
-    <p>Abre la consola para ver la lista final.</p>
+    <main>
+      <label for="tarea-input">Nueva tarea</label>
+      <div>
+        <input id="tarea-input" type="text" placeholder="Escribe una tarea" />
+        <button id="agregar-btn" type="button">Agregar</button>
+      </div>
+      <ul id="lista-tareas" aria-live="polite"></ul>
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
